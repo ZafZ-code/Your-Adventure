@@ -8,7 +8,7 @@ from pydantic import BaseModel
 
 class StoryOptionSchema(BaseModel):
     text : str
-    node_id : Optional[str] = None
+    node_id : Optional[int] = None
 
 # Won't be used directly in my API (Base) ; used as parent class 
 class StoryNodeBase(BaseModel):

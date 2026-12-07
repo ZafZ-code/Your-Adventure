@@ -17,7 +17,7 @@ class Settings(BaseSettings):
 
     ALLOWED_ORIGINS: str = ""
 
-    OPENAI_API_KEY: str 
+    GOOGLE_API_KEY: str 
 
 
     @field_validator("ALLOWED_ORIGINS")
